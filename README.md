@@ -70,6 +70,10 @@ Reload Ghostty's config with **`Ctrl+Shift+,`** (Linux) or **`Cmd+Shift+,`** (ma
 
 Pair either theme in Ghostty with `agy`'s built-in `/theme dark` (TrueColor UI + matching 16-color ANSI statusline) or `/theme terminal` so the whole shell and CLI feel like one environment.
 
+## Also available for
+
+- **[foot](https://github.com/OleksiyM/foot-agy-dark)** — lightweight Wayland terminal port (`OleksiyM/foot-agy-dark`).
+
 ## License
 
 [MIT](LICENSE)
